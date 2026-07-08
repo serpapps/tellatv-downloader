@@ -1,4 +1,4 @@
-# TellaTV Downloader (Browser Extension)
+# TellaTV Video Downloader (Browser Extension)
 
 > Download Tella videos, screen recordings, and presentations as MP4 files from Tella pages and supported embeds.
 
@@ -12,7 +12,7 @@ TellaTV Downloader is a browser extension built for people who want a simpler wa
 
 ## Links
 
-- :rocket: Get it here: [TellaTV Downloader](https://serp.ly/tellatv-downloader)
+- :rocket: Get it here: [TellaTV Downloader](https://serp.ly/tellatv-downloader?via=github)
 - :new: Latest release: [GitHub Releases](https://github.com/serpapps/tellatv-downloader/releases/latest)
 - :question: Help center: [SERP Help](https://help.serp.co/en/)
 - :beetle: Report bugs: [GitHub Issues](https://github.com/serpapps/tellatv-downloader/issues)
@@ -123,7 +123,7 @@ The extension only works on videos you can already access in your current browse
 - No credit card required for the trial
 - Unlimited downloads are available with a paid license
 
-Start here: [https://serp.ly/tellatv-downloader](https://serp.ly/tellatv-downloader)
+Start here: [https://serp.ly/tellatv-downloader?via=github](https://serp.ly/tellatv-downloader?via=github)
 
 ## Installation Instructions
 
