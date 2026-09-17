@@ -1,0 +1,87 @@
+{
+  "manifest_version": 3,
+  "name": "Downloader for TellaTV",
+  "version": "4.0.5",
+  "description": "Download videos from TellaTV pages and shared video content.",
+  "permissions": [
+    "downloads",
+    "activeTab",
+    "storage",
+    "tabs",
+    "scripting",
+    "offscreen",
+    "cookies",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": [
+    "https://api.github.com/*",
+    "https://auth.serp.co/*",
+    "https://www.tella.tv/*",
+    "https://*.tella.tv/*",
+    "https://prod-stream.tella.tv/*"
+  ],
+  "background": {
+    "service_worker": "serp-bundles/background-service-worker.graph.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.tella.tv/*",
+        "https://*.tella.tv/*"
+      ],
+      "css": [
+        "styles/overlay-buttons.css"
+      ],
+      "js": [
+        "serp-bundles/content-1.graph.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Downloader for TellaTV",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "download-manager/integration-helper.js",
+        "download-manager/download-manager.js",
+        "download-manager/download-manager-config.js",
+        "download-manager/download-manager-state.js",
+        "download-manager/download-manager-ui.js",
+        "detectors/video-detector.js",
+        "detectors/tella-detector.js"
+      ],
+      "matches": [
+        "https://www.tella.tv/*",
+        "https://*.tella.tv/*"
+      ]
+    },
+    {
+      "resources": [
+        "offscreen-faststream.html",
+        "offscreen-faststream-legacy.js",
+        "indexed-db.js"
+      ],
+      "matches": [
+        "*://*/*"
+      ]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self';",
+    "sandbox": "sandbox allow-scripts allow-forms allow-popups allow-modals; script-src 'self' 'unsafe-inline' 'unsafe-eval'; child-src 'self';"
+  }
+}
